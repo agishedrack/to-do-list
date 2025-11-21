@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="cards">
+        <div class="card-one">
+          <div class="menu">
+            <h2>Menu</h2>
+            <div>
+              <i class="fa-solid fa-bars"></i>
+            </div>
+          </div>
+          <div class="sch">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <p>Search</p>
+          </div>
+          <div class="tk">
+            <p>TASKS</p>
+          </div>
+          <div class="up">
+            <div class="svg">
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path
+                    d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p>Upcoming</p>
+              </div>
+            </div>
+
+            <div>
+              <p>22</p>
+            </div>
+          </div>
+          <div class="today">
+            <div class="tod">
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path
+                    d="M280-600v-80h560v80H280Zm0 160v-80h560v80H280Zm0 160v-80h560v80H280ZM160-600q-17 0-28.5-11.5T120-640q0-17 11.5-28.5T160-680q17 0 28.5 11.5T200-640q0 17-11.5 28.5T160-600Zm0 160q-17 0-28.5-11.5T120-480q0-17 11.5-28.5T160-520q17 0 28.5 11.5T200-480q0 17-11.5 28.5T160-440Zm0 160q-17 0-28.5-11.5T120-320q0-17 11.5-28.5T160-360q17 0 28.5 11.5T200-320q0 17-11.5 28.5T160-280Z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p>Today</p>
+              </div>
+            </div>
+            <div class="fve">
+              <p>5</p>
+            </div>
+          </div>
+          <div class="calle">
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-160 0q-17 0-28.5-11.5T280-440q0-17 11.5-28.5T320-480q17 0 28.5 11.5T360-440q0 17-11.5 28.5T320-400Zm320 0q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-160 0q-17 0-28.5-11.5T280-280q0-17 11.5-28.5T320-320q17 0 28.5 11.5T360-280q0 17-11.5 28.5T320-240Zm320 0q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <p>Calender</p>
+            </div>
+          </div>
+
+          <div class="sticky">
+            <div class="sti">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M200-200h360v-200h200v-360H200v560Zm0 80q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v400L600-120H200Zm80-280v-80h200v80H280Zm0-160v-80h400v80H280Zm-80 360v-560 560Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <p>Sticky wall</p>
+            </div>
+          </div>
+          <div>
+            <p>LISTS</p>
+          </div>
+          <div class="personal">
+            <div class="pe">
+              <div class="iii">
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>Personal</p>
+              </div>
+            </div>
+
+            <div>
+              <p>3</p>
+            </div>
+          </div>
+          <div class="work">
+            <div class="wo">
+              <div class="ii">
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>Work</p>
+              </div>
+            </div>
+            <div>
+              <p>6</p>
+            </div>
+          </div>
+          <div class="list1">
+            <div class="aa">
+              <div>
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>List1</p>
+              </div>
+            </div>
+            <div>
+              <p>1</p>
+            </div>
+          </div>
+          <div class="lis">
+            <div class="ls">
+              <div>
+                <i class="fa-solid fa-plus"></i>
+              </div>
+              <div>
+                <p>Add new list</p>
+              </div>
+            </div>
+          </div>
+          <div class="tag">
+            <p>TAGS</p>
+          </div>
+          <div class="tags">
+            <div class="t1">
+              <p>Tag1</p>
+            </div>
+            <div class="t1">
+              <p>Tag2</p>
+            </div>
+            <div class="t1">
+              <p>+ Add Tag</p>
+            </div>
+          </div>
+          <div class="setting">
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M280-600v-80h560v80H280Zm0 160v-80h560v80H280Zm0 160v-80h560v80H280ZM160-600q-17 0-28.5-11.5T120-640q0-17 11.5-28.5T160-680q17 0 28.5 11.5T200-640q0 17-11.5 28.5T160-600Zm0 160q-17 0-28.5-11.5T120-480q0-17 11.5-28.5T160-520q17 0 28.5 11.5T200-480q0 17-11.5 28.5T160-440Zm0 160q-17 0-28.5-11.5T120-320q0-17 11.5-28.5T160-360q17 0 28.5 11.5T200-320q0 17-11.5 28.5T160-280Z"
+                />
+              </svg>
+            </div>
+
+            <div>
+              <p>Settings</p>
+            </div>
+          </div>
+          <div class="signout">
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h280v80H200Zm440-160-55-58 102-102H360v-80h327L585-622l55-58 200 200-200 200Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <p>Singn out</p>
+            </div>
+          </div>
+        </div>
+        <div class="cardtwo">
+          <div class="toda">
+            <div>
+              <h2>Today</h2>
+            </div>
+            <div>
+              <p>5</p>
+            </div>
+          </div>
+          <div class="add">
+            <div>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div>
+              <p>Add New task</p>
+            </div>
+          </div>
+          <div class="research">
+            <div class="cc">
+              <div>
+                <input type="checkbox" />
+              </div>
+              <div>
+                <p>Research content ideas</p>
+              </div>
+            </div>
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="create">
+            <div class="box">
+              <div>
+                <input type="checkbox" />
+              </div>
+              <div>
+                <p>Create a database of guest authors</p>
+              </div>
+            </div>
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="renew">
+            <div class="re">
+              <div>
+                <input type="checkbox" />
+              </div>
+              <div>
+                <p>Renew drivers license</p>
+              </div>
+            </div>
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="subt">
+            <div class="cl">
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path
+                    d="M580-240q-42 0-71-29t-29-71q0-42 29-71t71-29q42 0 71 29t29 71q0 42-29 71t-71 29ZM200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p>22-05-22</p>
+              </div>
+            </div>
+            <div class="sb">
+              <div>
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>subtasks</p>
+              </div>
+            </div>
+            <div class="pss">
+              <div>
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>personal</p>
+              </div>
+            </div>
+          </div>
+          <div class="ca">
+            <div class="cac">
+              <div>
+                <input type="checkbox" />
+              </div>
+              <div>
+                <p>Consult accountant</p>
+              </div>
+            </div>
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="lt">
+            <div class="t">
+              <div>
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>List</p>
+              </div>
+            </div>
+
+            <div class="ei">
+              <div>
+                <i class="fa-solid fa-square"></i>
+              </div>
+              <div>
+                <p>subtasks</p>
+              </div>
+            </div>
+          </div>
+          <div class="pbc">
+            <div class="ee">
+              <div>
+                <input type="checkbox" name="" id="" />
+              </div>
+              <div>
+                <p>Print business card</p>
+              </div>
+            </div>
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#e3e3e3"
+              >
+                <path
+                  d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="card3">
+          <div class="taskk">
+            <h2>Task:</h2>
+          </div>
+          <div class="ne">
+            <p>Renew drivers license</p>
+          </div>
+          <div class="dsc">
+            <p>Description</p>
+          </div>
+          <div class="lst">
+            <div>
+              <p>List</p>
+            </div>
+            <div class="pl">
+              <p>Personal</p>
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path d="M480-360 280-560h400L480-360Z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="due">
+            <div>
+              <p>Due date</p>
+            </div>
+            <div class="au">
+              <div>
+                <p>11-03-22</p>
+              </div>
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#e3e3e3"
+                >
+                  <path d="M480-360 280-560h400L480-360Z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="tt">
+            <div class="ttt">
+              <p>Tags</p>
+            </div>
+            <div class="tttt">
+              <p>Tag1</p>
+            </div>
+            <div class="ttttt">
+              <p>+ Add Tags</p>
+            </div>
+          </div>
+          <div class="stss">
+            <h2>Subtasks</h2>
+          </div>
+          <div class="ans">
+            <div>
+              <i class="fa-solid fa-plus"></i>
+            </div>
+            <div>
+              <p>Add New subtask</p>
+            </div>
+          </div>
+          <div class="sbt">
+            <p>subtask</p>
+          </div>
+          <div class="del">
+            <div class="le">
+              <a href="#">Delete Task</a>
+            </div>
+            <div class="han">
+              <a href="#">save changes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
